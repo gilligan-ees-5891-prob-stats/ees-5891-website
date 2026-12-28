@@ -19,13 +19,11 @@
 /lectures/semester/
 /lectures/old_semester/
 /lectures/old-semester/
+/lectures/*-semester/
 #
 # Hugo working files
 #
 /public/
-/static/static/
-/static/video/
-*cache/
 .hugo_build.lock
 #
 # Project local working files that should not be committed
@@ -62,3 +60,9 @@ tmp*.tex
 *.lock~
 
 * - Copy.*
+
+#
+# Large static files used for local rendering. Don't add to repository.
+#
+/static/video/
+/static/static/

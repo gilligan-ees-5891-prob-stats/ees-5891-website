@@ -1,7 +1,7 @@
-baseurl = "https://ees5891.jgilligan.org"
+baseurl = "https://ees5891-prob-stats.jgilligan.org"
 languageCode = "en-us"
 defaultContentLanguage = "en-us"
-title = "EES 4891/5891-01"
+title = "EES 4891/5891-02"
 theme = "hugo-syllabus"
 # disqusShortname = ""
 enableRobotsTXT = true
@@ -138,10 +138,10 @@ ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_files$", "_cache$", "_scripts$", "_
   identifier = "GitHub"
   name = "Class Repos"
   pre = "<i class=\"button-icon fab fa-2x fa-github\"></i>"
-  url = "https://github.com/gilligan-ees-5891-spring-2025"
+  url = "https://github.com/gilligan-ees-5891-2027"
 
 [params]
-  profname = "Jonathan Gilligan"
+  profname = "J. Magnolia Gilligan"
   dateFormat = "January 2, 2006"
   background = "img/stan-corrplot.png"
   backgroundCredit = ""
@@ -150,22 +150,22 @@ ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_files$", "_cache$", "_scripts$", "_
   backgroundSize = "cover"
   backgroundBlendMode = "multiply"
   backgroundRepeat = "repeat-y"
-  shortCourseName = "EES 4891/5891-01"
-  fullCourseName = "EES 4891/5891-01: Probability and Statistics for the Geosciences"
-  semester = "Spring 2025"
+  shortCourseName = "EES 4891/5891-02"
+  fullCourseName = "EES 4891/5891-02: Probability and Statistics for the Geosciences"
+  semester = "Spring 2027"
   courseCatalogEntry = "Fundamentals of probability and statistics for the Earth & Envirommental Sciences, with applications in R. Probability distributions, descriptive statistics, statistical testing, regression analysis, elements of time-series analysis and multivariate statistics, principal components analysis, reproducible research methods, principles of statistical computing using R. Familiarity with calculus and linear algebra is assumed. [3] (MNS)"
   siteGitHub = "https://github.com/gilligan-ees-5891-prob-stats/ees-5891-website.git"
 
   [params.author]
-  name = "Jonathan Gilligan"
+  name = "J. Magnolia Gilligan"
   bio = ""
   job = "Professor"
   location = "Vanderbilt University"
-  gravatarEmail = "jonathan.gilligan@gmail.com"
+  gravatarEmail = "magnolia@jmgilligan.org"
   # Your profile picture
   #  picture = ""
-  homepage = "https://www.jonathangilligan.org"
-  twitter = "jg_environ"
+  homepage = "https://www.magnoliagilligan.org"
+  bluesky = "jmgilligan.org"
 
   [params.fontAwesomePro]
     key = "sha384-POYwD7xcktv3gUeZO5s/9nUbRJG/WOmV6jfEGikMJu77LGYO8Rfs2X7URG822aum"
@@ -173,17 +173,17 @@ ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_files$", "_cache$", "_scripts$", "_
 
   [params.lectures]
     times = "TR 8:00--9:15"
-    classroom = "SC "
+    classroom = "SC 5722"
 
   [params.prof]
-    name = "Jonathan Gilligan"
+    name = "J. Magnolia Gilligan"
     lastname = "Gilligan"
     pronouns = "they/them/theirs"
     title = "Prof."
-    email = "jonathan.gilligan@vanderbilt.edu"
-    url = "https://www.jonathangilligan.org"
-    office = "SC 5722 (7th Floor of Stevenson 5)"
-    officeHours = "M 10:00--11:00, T 11:00--12:00, or by appointment"
+    email = "j.magnolia.gilligan@vanderbilt.edu"
+    url = "https://www.magnoliagilligan.org"
+    office = "SC 5735"
+    officeHours = "By appointment"
 
   [params.ta]
     hasTA = false
@@ -194,7 +194,7 @@ ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_files$", "_cache$", "_scripts$", "_
     reading = true
 
   [params.ip]
-    copyright = "Copyright 2018--2025, <a href=\"https://www.jonathangilligan.org\" target=\"_blank\">Jonathan Gilligan</a>."
+    copyright = "Copyright 2018--2027, <a href=\"https://www.magnoliagilligan.org\" target=\"_blank\">J. Magnolia Gilligan</a>."
     licenseIcon = "/img/cc-by.svg"
     licenseURL = "https://creativecommons.org/licenses/by/4.0/"
     licenseTitle = "Creative Commons Attribution License"
@@ -202,3 +202,9 @@ ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_files$", "_cache$", "_scripts$", "_
   [params.mathjax]
     extensions = [ "color.js", "mhchem.js" ]
     sansserif = false
+
+[security]
+  allowContent = ['text/html', 'text/markdown', 'text/pandoc']
+[mediaTypes]
+  [mediaTypes.'application/x-netlogo']
+    suffixes = ['nlogo', 'nlogox']

@@ -1,43 +1,43 @@
 [Settings]
-  ID = "ees5891"
+  ID = "ees5891-prob-stats"
 
 [build]
   publish = "public/"
   command = "git submodule update --remote && cd themes/hugo-syllabus && git status && cd ../.. && hugo"
 
 [build.environment]
-  HUGO_VERSION = "0.136.2"
+  HUGO_VERSION = "0.165.0"
 
 [context.production]
   branch = "main"
 
 [[redirects]]
-  from = "https://www.ees5891.jgilligan.org/*"
-  to   = "https://ees5891.jgilligan.org/:splat"
+  from = "https://www.ees5891-prob-stats.jmgilligan.org/*"
+  to   = "https://ees5891-prob-stats.jmgilligan.org/:splat"
   force = true
   status = 301
 
 [[redirects]]
-  from = "http://www.ees5891.jgilligan.org/*"
-  to   = "https://ees5891.jgilligan.org/:splat"
+  from = "http://www.ees5891-prob-stats.jmgilligan.org/*"
+  to   = "https://ees5891-prob-stats.jmgilligan.org/:splat"
   force = true
   status = 301
 
 [[redirects]]
-  from = "https://ees5891.netlify.com/*"
-  to   = "https://ees5891.jgilligan.org/:splat"
+  from = "https://ees5891-prob-stats.netlify.com/*"
+  to   = "https://ees5891-prob-stats.jmgilligan.org/:splat"
   force = true
   status = 301
 
 [[redirects]]
   from = "http://ees5891.netlify.com/*"
-  to   = "https://ees5891.jgilligan.org/:splat"
+  to   = "https://ees5891.jmgilligan.org/:splat"
   force = true
   status = 301
 
 [[redirects]]
   from = "/static/*"
-  to = "https://static.jgilligan.org/ees5891/:splat"
+  to = "https://static.jmgilligan.org/ees5891-prob-stats/:splat"
   status = 200
 
 [[redirects]]
