@@ -1,0 +1,219 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{mathptmx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage[version=4]{mhchem}
+% \usepackage{longtable}
+\usepackage{caption}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{colortbl}
+% \usepackage{pdflscape}
+\usepackage{tabu}
+\usepackage{threeparttable}
+\usepackage{threeparttablex}
+% \usepackage[normalem]{ulem}
+\usepackage{makecell}
+\usepackage{xcolor}
+\usepackage{makecmds}
+
+\newcommand{\COO}{\ce{CO2}}
+\newcommand{\methane}{\ce{CH4}}
+\newcommand{\degC}{^\circ \mathrm{C}}
+\newcommand{\degF}{^\circ \mathrm{F}}
+\newcommand{\water}{\mathrm{H_2O}}
+\newcommand{\carb}{\ce{CO3^2-}}
+\newcommand{\bicarb}{\ce{HCO3-}}
+\newcommand{\carbonic}{\ce{H2CO3}}
+\newcommand{\Hplus}{\ce{H+}}
+\newcommand{\OH}{\ce{OH-}}
+\newcommand{\silica}{\ce{SiO2}}
+\newcommand{\calcite}{\ce{CaCO3}}
+\newcommand{\Caplus}{\ce{Ca^2+}}
+\newcommand{\silicate}{\ce{SiO3^2-}}
+\newcommand{\CaSi}{\ce{CaSiO3}}
+\newcommand{\pH}{p\ce{H}}
+\newcommand{\permil}{\permille}
+
+\newcommand{\RStats}{{\sffamily\scshape R}}
+\newcommand{\RStatsURL}{\url{https://r-project.org/}}
+\newcommand{\RStudio}{{\sffamily\scshape RStudio}}
+\newcommand{\RStudioURL}{\url{https://posit.co/products/open-source/rstudio/}}
+\newcommand{\git}{{\ttfamily git}}
+\newcommand{\gitURL}{\url{https://git-scm.com}}
+
+\newcommand{\alintertext}[1]{%
+  \noalign{%
+    \vskip\belowdisplayshortskip
+    \vtop{\hsize=\linewidth#1\par
+      \expandafter}%
+    \expandafter\prevdepth\the\prevdepth
+  }%
+}
+
+\makeenvironment{Shaded}{\begin{snugshade}\small}{\end{snugshade}}
+\makecommand{\AttributeTok}[1]{\textcolor[rgb]{0.42,0.37,0.12}{#1}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={Transforming Data in R},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Transforming Data in R}
+\author{}
+\date{\vspace{-2.5em}Reading for Class \#7: Tuesday, Feb 02, 2027}
+
+\begin{document}
+\maketitle
+
+{
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+\subsection{Reading:}\label{reading}
+
+\subsubsection{Required Reading
+(everyone):}\label{required-reading-everyone}
+
+\begin{itemize}
+\tightlist
+\item
+  R for Data Science, Ch. 2--3.
+\end{itemize}
+
+\subsubsection{Reading Notes:}\label{reading-notes}
+
+\subsection{Overview of the reading}\label{overview-of-the-reading}
+
+\begin{itemize}
+\tightlist
+\item
+  See the homework assignment for the exercises you whould do.
+\end{itemize}
+
+\subsubsection{Chapter 2}\label{chapter-2}
+
+This very short chapter goes over the basics of coding in R. It
+discusses creating variables to store data or other information, and
+calling functions to transform data.
+
+\subsubsection{Chapter 3}\label{chapter-3}
+
+This chapter is longer and gets into how we organize data in R. There
+are many ways to organize and work with data, and for this book and this
+course, we will follow Hadley Wickham's principles of tidy data. The
+principles of tidy data are explained in section 5.2, which we will read
+for NULL.
+
+This chapter focuses on the \texttt{dplyr} package, which is part of the
+larger \texttt{tidyverse} package.
+
+The \texttt{dplyr} package (pronounced ``Dee-Plier'', like ``pliers'')
+defines a data structure called a \texttt{tibble} (which stands for
+``Tidy Table''), and a suite of functions for transforming
+\texttt{tibble}s. A \texttt{tibble} is a variation on an R
+\texttt{data.frame}, and you can mostly consider the two to be the same.
+
+In a \texttt{tibble}, each row represents a different measurement or
+observation, and it contains columns, which represent the different
+variables you record for each observation:
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={Diagram showing the
+structure of a tibble}]{_images/tidy-1.png}}
+\caption{Diagram showing the structure of a \protect\texttt{tibble}}
+\end{figure}
+
+The \texttt{dplyr} package defines many functions to manipulate and
+transform \texttt{tibble}s. The most important for this chapter are: *
+\texttt{filter} to create a new \texttt{tibble} by choosing certain rows
+that match conditions given in \texttt{filter}. * \texttt{arrange} to
+rearrange a tibble by putting the rows in order of different columns,
+from smallest to largest or largest to smallest. * \texttt{select} to
+create a new \texttt{tibble} by selecting a subset of the columns, and
+optionally renaming and re-ordering them. * \texttt{rename} and
+\texttt{rerlocate} can change the names of columns or the order of
+columns in the table. * \texttt{mutate} to change the values of certain
+columns or create new columns. You can use other columns to set the
+value of the new column to things like the sum, difference, product,
+ratio, or other functions of other columns. * The pipe
+\texttt{\textbar{}\textgreater{}} lets you easily connect multiple
+functions to create a new \texttt{tibble} from a combination of these
+functions. * \texttt{group\_by} and \texttt{ungroup} let you perform
+operations on groups of rows in a \texttt{tibble}. For instance, if a
+\texttt{tibble} contains measurements of rocks retrieved from five
+different sites, you can use \texttt{group\_by} to report the average
+silica content of rocks at each site. * \texttt{summarize} lets you
+generate summary statistics, such as mean, median, standard deviation,
+maximum, or minimum, for selected columns. * \texttt{slice} functions
+let you select certain rows from a \texttt{tibble}, such as the 5 rows
+with the greatest values for a certain column.
+
+There is a lot more to \texttt{dplyr}, but this will get us started.
+
+\end{document}

@@ -2,7 +2,7 @@
 title: Introduction to Reproducible Research
 subtitle: '`r params$par_subtitle`'
 author: Jonathan Gilligan
-pubdate: '2026-01-22'
+pubdate: '2026-12-28'
 date: '`r params$par_date`'
 bibliography: reproducible-research.bib
 slug: intro-repro-research
@@ -12,7 +12,7 @@ params:
   par_subtitle: ~
 output:
   blogdown::html_page:
-    md_extensions: +tex_math_single_backslash+compact_definition_lists
+    md_extensions: +tex_math_single_backslash+definition_lists
     toc: yes
 ---
 # Why Do We Need Reproducible Research?
