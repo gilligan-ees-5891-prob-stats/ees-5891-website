@@ -1,7 +1,7 @@
 ---
 title: Introduction to Reproducible Research
 subtitle: '`r params$par_subtitle`'
-author: Jonathan Gilligan
+author: J. Magnolia Gilligan
 pubdate: '2026-12-28'
 date: '`r params$par_date`'
 bibliography: reproducible-research.bib
